@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --breakpoint-md: 50rem;
+}
+
+@keyframes record-cue {
+  from { transform: rotate(-65deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes sleeve-in {
+  from { transform: translateY(10px); }
+  to { transform: translateY(0); }
+}
