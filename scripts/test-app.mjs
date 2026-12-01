@@ -42,4 +42,14 @@ assert.equal(new Set(ids).size, ids.length, 'Les identifiants des projets doiven
 for (const id of ids) {
   assert.match(id, /^[a-z0-9-]+$/);
 }
+for (const project of projects) {
+  assert.ok(
+    project.screenshot.startsWith('./content/screenshots/'),
+    `Chemin de capture incompatible avec le déploiement : ${project.screenshot}`,
+  );
+  assert.ok(
+    fs.existsSync(`public/${project.screenshot.slice(2)}`),
+    `Capture manquante : ${project.screenshot}`,
+  );
+}
 console.log('Tests application réussis : sélection intégrée, navigation, liens et contact.');

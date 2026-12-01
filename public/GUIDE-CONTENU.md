@@ -14,7 +14,7 @@ informations vérifiables avant publication. Le dépôt est le seul lien externe
 
 1. Placez la capture dans `public/content/screenshots/`.
 2. Dans l’objet du projet, indiquez son chemin dans `screenshot`, par exemple
-   `/content/screenshots/mon-projet.webp`.
+   `./content/screenshots/mon-projet.webp`.
 3. Rédigez `alt` pour décrire l’image aux personnes qui utilisent un lecteur d’écran.
 
 Privilégiez WebP ou AVIF, évitez les espaces dans les noms de fichiers et gardez un
