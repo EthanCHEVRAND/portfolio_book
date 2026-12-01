@@ -41,6 +41,5 @@ const ids = projects.map(project => project.id);
 assert.equal(new Set(ids).size, ids.length, 'Les identifiants des projets doivent être uniques.');
 for (const id of ids) {
   assert.match(id, /^[a-z0-9-]+$/);
-  assert.ok(fs.existsSync(`public/content/projects/${id}.md`), `Récit manquant : ${id}.md`);
 }
-console.log('Tests application réussis : sélection intégrée, navigation, liens, contact et fichiers projets.');
+console.log('Tests application réussis : sélection intégrée, navigation, liens et contact.');

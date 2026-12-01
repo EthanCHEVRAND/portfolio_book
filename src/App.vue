@@ -7,7 +7,6 @@ import HomePage from './pages/HomePage.vue';
 import ProjectsPage from './pages/ProjectsPage.vue';
 import AboutPage from './pages/AboutPage.vue';
 import JourneyPage from './pages/JourneyPage.vue';
-import WatchPage from './pages/WatchPage.vue';
 import ContactPage from './pages/ContactPage.vue';
 import NotFoundPage from './pages/NotFoundPage.vue';
 import { useNavigation } from './composables/useNavigation';
@@ -20,7 +19,6 @@ const views: Record<string, Component> = {
   '/': HomePage,
   '/a-propos': AboutPage,
   '/parcours': JourneyPage,
-  '/veille': WatchPage,
   '/contact': ContactPage,
 };
 const currentView = computed(() => views[path.value] || NotFoundPage);

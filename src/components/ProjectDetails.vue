@@ -3,7 +3,6 @@ import type { Project } from '../types';
 import { ui } from '../ui';
 import ExternalLink from './ExternalLink.vue';
 import ProjectMedia from './ProjectMedia.vue';
-import ProjectArticle from './ProjectArticle.vue';
 
 defineProps<{ project: Project; index: number }>();
 </script>
@@ -28,7 +27,6 @@ defineProps<{ project: Project; index: number }>();
         <p class="text-base leading-relaxed">{{ project.subtitle }}</p>
         <p class="mt-3 text-sm leading-relaxed text-[#6b6152]">{{ project.context }}</p>
         <div class="mt-5 flex flex-wrap gap-3">
-          <ExternalLink :href="project.demo" label="Voir la démonstration" :class="ui.primaryButton" />
           <ExternalLink :href="project.repo" label="Code source" :class="ui.secondaryButton" />
         </div>
       </div>
@@ -65,9 +63,5 @@ defineProps<{ project: Project; index: number }>();
         <p class="mt-3 text-sm leading-relaxed text-[#6b6152]">{{ project.challenge }}</p>
       </div>
     </details>
-
-    <div class="mx-auto max-w-3xl pt-8">
-      <ProjectArticle :slug="project.id" :color="project.color" />
-    </div>
   </article>
 </template>

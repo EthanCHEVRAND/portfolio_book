@@ -1,4 +1,4 @@
-/** Short project information. The long-form story lives in public/content/projects/. */
+/** Project information displayed on the projects page. */
 export interface Project {
   id: string;
   title: string;
@@ -13,7 +13,6 @@ export interface Project {
   context: string;
   features: string[];
   tools: string[];
-  demo: string;
   repo: string;
   screenshot: string;
   alt: string;

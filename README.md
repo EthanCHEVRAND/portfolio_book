@@ -20,8 +20,7 @@ Ouvrez l’adresse affichée par Vite. Avec pnpm, utilisez les commandes équiva
 | --- | --- |
 | Renseigner mon identité et mes coordonnées | `src/data/profile.ts` |
 | Modifier les projets, liens et résumés | `src/data/projects.ts` |
-| Écrire un récit et ajouter des captures | `public/content/projects/identifiant.md` |
-| Ajouter mes images | `public/images/` (à créer) |
+| Ajouter une capture de projet | `public/content/screenshots/` |
 | Renseigner compétences, formation et veille | `src/data/background.ts` |
 | Modifier une page | Son fichier dans `src/pages/` |
 | Modifier le menu | `src/data/navigation.ts` et `components/SiteHeader.vue` |
@@ -31,7 +30,7 @@ Ouvrez l’adresse affichée par Vite. Avec pnpm, utilisez les commandes équiva
 | Fournir mon vrai CV | Remplacer `public/cv.pdf` |
 
 Remplacez les `[À COMPLÉTER]` par des faits vérifiables. Le PDF livré est un modèle.
-Le guide `GUIDE-CONTENU.md` donne des exemples de Markdown.
+Le guide `GUIDE-CONTENU.md` explique comment compléter les fiches et leurs captures.
 
 ## Lire le code, simplement
 
@@ -48,7 +47,7 @@ src/
   types.ts                # Structure d’un projet et du formulaire
   ui.ts                   # Styles Tailwind communs
 public/
-  content/projects/       # Un récit Markdown par projet
+  content/screenshots/    # Captures des projets
   cv.pdf                  # À remplacer par le CV final
 ```
 
@@ -60,7 +59,7 @@ depuis une autre technologie.
 
 Les rubriques principales restent des pages distinctes. **Les projets ne sont pas
 des pages** : sur `#/projets`, choisir un vinyle met à jour toute la fiche située
-juste en dessous, y compris ses captures et son récit Markdown.
+juste en dessous, avec son résumé et ses captures.
 
 Depuis l’accueil, `#/projets?selection=stage` présélectionne un disque sur cette même
 page. Les anciennes adresses `#/projets/stage` affichent la collection avec ce disque

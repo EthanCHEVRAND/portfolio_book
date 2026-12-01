@@ -132,15 +132,14 @@ Le déploiement réel, le nom de domaine et le dépôt Moodle ne sont pas effect
 - Accueil, Projets, À propos, Parcours et Contact deviennent des vues distinctes ;
   la veille possède aussi sa page.
 - Les projets n’ont plus de page individuelle : sélectionner un vinyle affiche
-  sa fiche complète directement sur la page Projets, y compris son récit Markdown.
+  son résumé et ses captures directement sur la page Projets.
 - Les liens de l’accueil présélectionnent un disque via `#/projets?selection=identifiant`.
 - Les anciennes adresses de fiches ouvrent cette collection avec le disque sélectionné.
 - Menu actif, titre d’onglet par page, focus repositionné sur le contenu après navigation,
   retour/précédent du navigateur et état « page introuvable ».
 - Le carrousel est conservé sur la page Projets et actualise le contenu placé dessous.
-- Chaque récit est un fichier Markdown indépendant dans `public/content/projects/`.
-- Titres, gras, souligné, italique, listes, citations, liens, code et plusieurs captures.
-- Le rendu n’injecte pas de HTML brut et filtre les protocoles des liens.
+- Les données de chaque projet sont regroupées dans `src/data/projects.ts`.
+- Les captures sont ajoutées dans `public/content/screenshots/`.
 - `GUIDE-CONTENU.md` explique comment compléter ou créer une fiche.
 
 Ce sont des routes rendues côté client avec fragments d’URL, pas des pages HTML
