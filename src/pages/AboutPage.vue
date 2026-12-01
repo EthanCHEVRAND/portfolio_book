@@ -30,7 +30,6 @@ import { ui } from '../ui';
           </p>
           <div class="mt-7 flex flex-wrap gap-3">
             <a href="#/parcours" :class="[ui.secondaryButton, ui.focus]">Ma formation <Icon /></a>
-            <a href="#/veille" :class="[ui.secondaryButton, ui.focus]">Ma veille informatique <Icon /></a>
           </div>
         </div>
       </div>
